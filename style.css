@@ -79,3 +79,8 @@ body{background:#f3eff3}
 /* Pre/post quiz score comparison */
 .quiz-score-pair{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.quiz-score-pair span{font-size:10px;color:#7e6d8a;background:#f7f2fa;border:1px solid #eee3f2;padding:5px 8px;border-radius:7px}.score-compare{margin:14px 0;padding:15px;background:#f8f4fc;border:1px solid #e8dced;border-radius:12px;color:#766087}.score-compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.score-compare-grid>div{background:#fff;border:1px solid #eee4f0;border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:4px}.score-compare-grid small{font-size:11px;color:#a092aa}.score-compare-grid strong{font-size:22px;color:#72578e}.score-compare-grid em{font-size:11px;color:#9d87b1;font-style:normal}.score-delta{margin-top:10px;padding:8px 10px;border-radius:8px;font-size:12px;font-weight:700;background:#e8f6ec;color:#45845c}.score-delta.declined{background:#fff0f2;color:#ae6978}.score-delta.same{background:#f0edf4;color:#85748f}.score-compare-note{font-size:11px;color:#9888a1;margin:10px 0 0;line-height:1.7}
 @media(max-width:600px){.quiz-score-pair span{font-size:9px}.score-compare-grid strong{font-size:19px}}
+/* Scores displayed directly on each lesson card */
+.lesson-card .quiz-score-pair{margin:10px 0 2px;display:flex;gap:6px;flex-wrap:wrap}
+.lesson-card .quiz-score-pair span{font-size:11px;padding:6px 9px;border-radius:8px;background:#f4edf8;border-color:#e8dced;color:#78628d}
+.lesson-card.quiz-completed .quiz-score-pair span{background:#e8f5eb;border-color:#d0e8d6;color:#4c8862}
+.lesson-card.quiz-completed .lesson-bottom span:last-child{color:#4c8862;font-weight:700}
